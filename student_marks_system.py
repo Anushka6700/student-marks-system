@@ -11,11 +11,7 @@ Concepts used: list, dictionary, functions, loops,
 #  "total": 270, "percentage": 90.0, "grade": "A+"}
 students = []
 
-# Subjects every student is marked in (change these as you like)
 SUBJECTS = ["Python", "Maths", "Web Dev" , "ECE" , "CS Fundamentals"]
-
-
-# ---------- Helper functions ----------
 
 def get_number(message, low, high):
     """Keep asking until the user types a valid number in the range."""
@@ -91,9 +87,7 @@ def read_marks():
         marks[subject] = get_number(f"  Marks in {subject} (0-100): ", 0, 100)
     return marks
 
-
 # ---------- Main features ----------
-
 def add_student():
     roll = get_roll("Enter roll number: ")
     if find_student(roll) is not None:
@@ -156,9 +150,7 @@ def show_topper_and_average():
     print(f"\nTopper        : {topper['name']} ({topper['percentage']}%)")
     print(f"Class average : {round(average, 2)}%")
 
-
 # ---------- Menu ----------
-
 def main():
     while True:
         print("\n===== Student Marks Management System =====")
@@ -188,8 +180,7 @@ def main():
             break
         else:
             print("  Invalid choice. Please pick 1-7.")
-
-
+          
 # This line makes main() run only when you run this file directly
 if __name__ == "__main__":
     main()
