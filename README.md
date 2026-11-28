@@ -53,7 +53,9 @@ The following grading scale is used to determine students' grades based on their
 **Anushka Khatana**
 
 B.Tech – Computer Science and Engineering (AI/ML)
+
 2601730432
+
 K.R. Mangalam University
 
 ---
